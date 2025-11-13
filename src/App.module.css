@@ -1,0 +1,81 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 1rem;
+  background-color: #e3f2fd;
+  border-radius: 8px;
+  color: #1976D2;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.peopleList {
+  margin-bottom: 1rem;
+}
+
+.addButton {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-bottom: 1rem;
+}
+
+.addButton:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.addButton:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.matchButton {
+  display: block;
+  width: 100%;
+  padding: 1.25rem;
+  background-color: #FF5722;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 1rem;
+}
+
+.matchButton:hover:not(:disabled) {
+  background-color: #E64A19;
+}
+
+.matchButton:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
